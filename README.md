@@ -21,4 +21,5 @@
 | [0601-human-traffic-of-stadium](https://github.com/shaurya534/sql-solutions/tree/master/0601-human-traffic-of-stadium) |
 | [0619-biggest-single-number](https://github.com/shaurya534/sql-solutions/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/shaurya534/sql-solutions/tree/master/0620-not-boring-movies) |
+| [1045-customers-who-bought-all-products](https://github.com/shaurya534/sql-solutions/tree/master/1045-customers-who-bought-all-products) |
 <!---LeetCode Topics End-->
