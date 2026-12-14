@@ -24,5 +24,6 @@
 | [0620-not-boring-movies](https://github.com/shaurya534/sql-solutions/tree/master/0620-not-boring-movies) |
 | [1045-customers-who-bought-all-products](https://github.com/shaurya534/sql-solutions/tree/master/1045-customers-who-bought-all-products) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/shaurya534/sql-solutions/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1148-article-views-i](https://github.com/shaurya534/sql-solutions/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/shaurya534/sql-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
